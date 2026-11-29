@@ -1,0 +1,14 @@
+,Keras,KerasNLP
+test LOC share %,41.2,30.7
+avg LOC/file,290.7,123.2
+max LOC file,11618.0,602.0
+% imports internal,79.6,78.8
+% imports stdlib,5.7,8.3
+% imports third-party,14.6,12.9
+per file: Lambda,0.52,0.05
+per file: Try,0.34,0.06
+per file: With,2.17,0.31
+per file: Raise,2.63,0.44
+per file: Assert,0.0,0.01
+per file: ListComp,0.9,0.29
+per file: AnnAssign,0.01,0.0

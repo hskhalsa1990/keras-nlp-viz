@@ -1,0 +1,16 @@
+module,Keras,KerasNLP,total
+jax,406,2,408
+numpy,353,15,368
+tensorflow,207,66,273
+pytest,133,80,213
+absl,142,25,167
+torch,132,4,136
+scipy,18,0,18
+sklearn,17,0,17
+ml_dtypes,10,0,10
+grain,10,0,10
+tensorflow_text,0,9,9
+flax,9,0,9
+litert_torch,8,0,8
+rich,5,3,8
+tree,0,6,6
