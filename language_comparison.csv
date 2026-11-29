@@ -1,0 +1,19 @@
+lang,Keras · files,KerasNLP · files,Keras · loc,KerasNLP · loc
+Python,989,368,278170,45451
+Jupyter Notebook,0,10,0,2330
+Markdown,8,20,662,1510
+YAML,20,3,859,186
+License text,1,1,169,170
+Plain text,7,8,107,77
+INI / Config,0,9,0,143
+TOML,1,1,106,8
+Shell (Bash),3,4,24,85
+JSON,5,2,53,40
+JavaScript,1,0,43,0
+No extension (other),1,1,25,16
+Citation (CFF),1,0,18,0
+SentencePiece model (binary),0,8,0,0
+Dockerfile,0,1,0,2
+GitHub CODEOWNERS,1,0,2,0
+Keras model archive,1,0,0,0
+Image (PNG),0,1,0,0

@@ -1,0 +1,7 @@
+,Typing,Execution,Memory,Used here via,Typical role in ML
+Python,dynamic,interpreted (bytecode VM),GC + refcount,python3 demo.py,"research, Keras itself"
+Java,static,JIT-compiled JVM,garbage collected,java Demo.java,"serving, big-data tools"
+C++,static,ahead-of-time native,manual / RAII,g++ -O2 -std=c++17,"inference runtimes, kernels"
+C,static,ahead-of-time native,manual,gcc -O2 -std=c99,low-level kernels
+JavaScript,dynamic,JIT-compiled (V8),garbage collected,node demo.js,browser/TF.js
+Perl,dynamic,interpreted,refcount,perl demo.pl,text preprocessing scripts
